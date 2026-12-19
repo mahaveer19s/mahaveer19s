@@ -1,68 +1,50 @@
-<div align="center">
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:102A43,100:1F6F8B&height=190&section=header&text=Mahaveer%20Suthar&fontSize=48&fontColor=F8FAFC&fontAlignY=42&desc=Java%20Developer%20%7C%20Backend%20%26%20Test%20Automation&descSize=18&descAlignY=72&descColor=D9EAF0" alt="Mahaveer Suthar — Java Developer, Backend and Test Automation" />
+</p>
 
-# Hi, I'm Mahaveer Suthar 👋
+<p align="center">
+  <a href="mailto:mahaveersuthar621@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-1F6F8B?style=flat-square&logo=gmail&logoColor=white" alt="Email Mahaveer" /></a>
+  <a href="https://github.com/mahaveer19s"><img src="https://img.shields.io/badge/GITHUB-mahaveer19s-243B53?style=flat-square&logo=github&logoColor=white" alt="Mahaveer on GitHub" /></a>
+  <img src="https://img.shields.io/badge/LOCATION-Vijayawada%2C%20India-486581?style=flat-square" alt="Vijayawada, India" />
+</p>
 
-### Java Developer · Backend & REST APIs · Test Automation
+## About
 
-📍 Vijayawada, Andhra Pradesh, India
+Java developer at **Tata Consultancy Services**, contributing to the Dynaport (DP6) logistics application. I work on backend features and REST APIs, investigate application and database issues, and validate changes that support reliable business workflows. I've also helped resolve **50+ production issues**.
 
-[![Email](https://img.shields.io/badge/Email-Contact%20me-0A66C2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahaveersuthar621@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-mahaveer19s-181717?style=for-the-badge&logo=github)](https://github.com/mahaveer19s)
+## What I do
 
-</div>
-
----
-
-## 👨‍💻 About me
-
-I'm a Java developer with nearly 2 years of enterprise experience at Tata Consultancy Services, working on the Dynaport (DP6) logistics application. I build and enhance backend features and REST APIs, troubleshoot application and SQL issues, and validate changes to keep business workflows reliable. I've also contributed to resolving 50+ production issues.
-
-- 🔭 Working with Java, Spring Boot, REST APIs, and SQL
-- 🧪 Building skills in UI and API test automation
-- 🤝 Open to freelance projects and collaboration
-- 💬 Interested in backend development, API testing, and reliable software delivery
-
-## 🧰 Skills & tools
-
-| Backend & development | Testing & API validation | Data & developer tools |
+| Backend development | Testing & quality | Freelance support |
 | --- | --- | --- |
-| Java, Spring Boot, Spring MVC, Spring Data JPA, Hibernate, Spring Security, JWT, REST APIs | Selenium, Playwright, TestNG, REST Assured, JUnit, Postman | SQL, PostgreSQL, MySQL, SQL Server, Git, GitHub, Maven, Docker |
+| Java, Spring Boot, REST APIs, integrations, bug fixes | Selenium, Playwright, TestNG, REST Assured, Postman, SQL validation | Backend features, API development, debugging, test automation |
 
-**UI & AI-assisted development:** Claude · Antigravity  
-**Practices:** Debugging · Defect resolution · API integration · Agile/Scrum · SDLC
+## Technology
 
-## 🚀 Featured projects
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,selenium,playwright,postman,postgres,mysql,git,github,maven,docker,react,tailwind,js&perline=7" alt="Java, Spring, Selenium, Playwright, Postman, PostgreSQL, MySQL, Git, GitHub, Maven, Docker, React, Tailwind CSS, JavaScript" />
+</p>
+
+**Also familiar with:** Spring MVC · Spring Data JPA · Hibernate · Spring Security · JWT · SQL Server · JUnit · Claude · Antigravity
+
+## Projects
 
 ### TrustedJobs — Job Portal & Automation Platform
 **Java · Spring Boot · Spring Security · JWT · PostgreSQL · React · Docker · n8n**
 
-- Developed backend job portal features, REST APIs, user workflows, and database operations.
-- Implemented authentication and authorization with Spring Security and JWT.
-- Connected n8n workflows to Telegram notifications for job-related automation.
+Backend job-portal features, REST APIs, authentication, and database workflows, with n8n-powered Telegram notifications.
 
 ### VirCode PRO — Coding Practice & Examination Platform
-**Java 17 · Spring Boot · Spring Security · JWT · PostgreSQL · React**
+**Java 17 · Spring Boot · Spring Security · JWT · PostgreSQL · React · Tailwind CSS**
 
-- Built a coding practice and examination platform concept for college students.
-- Worked on REST API development, authentication, and PostgreSQL integration.
-- Created frontend interfaces using React and Tailwind CSS.
+A coding practice and examination platform concept for college students, with backend APIs, authentication, and database integration.
 
-## 💼 Freelance services
+## Experience
 
-Available for freelance work on:
+**Associate Engineer · Tata Consultancy Services** &nbsp;|&nbsp; Dec 2024 – Present  
+Dynaport (DP6) · Logistics domain
 
-- Java and Spring Boot backend features and REST API development
-- API integration, debugging, and SQL/database validation
-- Test automation and quality checks using Selenium, Playwright, TestNG, REST Assured, and Postman
+## Contact
 
-## 📫 Get in touch
+Available for freelance projects and collaboration. For Java backend, REST API, or test automation work, [get in touch by email](mailto:mahaveersuthar621@gmail.com).
 
-Have a project in mind? [Email me](mailto:mahaveersuthar621@gmail.com) or connect with me on [GitHub](https://github.com/mahaveer19s).
-
----
-
-<div align="center">
-
-*Building dependable backend services and helping teams ship with confidence.*
-
-</div>
+<p align="center"><sub>Vijayawada, Andhra Pradesh, India · Building dependable software, one feature at a time.</sub></p>
